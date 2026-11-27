@@ -10,8 +10,9 @@
     "packages/*"
   ],
   "files": [
-    "packages/*/bin",
-    "packages/*/src"
+    "packages/cli/bin/",
+    "packages/cli/src/",
+    "packages/core/src/"
   ],
   "engines": {
     "node": ">=20"
