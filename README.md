@@ -104,3 +104,7 @@ node packages/cli/bin/multitela.js --help
 2. **Android:** liga o motor escolhido, transmite a tela com o scrcpy, repassa os toques e sincroniza as rotas.
 3. **PWA e início automático:** `multitela install` registra o agente no login (systemd, launchd ou Agendador de Tarefas) e o painel pode ser instalado como app.
 4. **iPhone no macOS:** o Simulador do Xcode no mesmo painel.
+
+## Licença
+
+[MIT](LICENSE)

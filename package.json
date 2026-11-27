@@ -2,6 +2,7 @@
   "name": "multitela",
   "version": "0.1.0",
   "description": "Veja o seu site em vários tamanhos e o app nativo de verdade lado a lado, com as rotas sincronizadas.",
+  "license": "MIT",
   "type": "module",
   "bin": {
     "multitela": "packages/cli/bin/multitela.js"
