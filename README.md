@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/multitela-horizontal-escuro.svg">
+    <img alt="Multitela" src="assets/brand/multitela-horizontal-claro.svg" height="64">
+  </picture>
+</p>
+
 # Multitela
 
 Veja o seu site em vários tamanhos **e o app nativo de verdade** lado a lado, com as rotas sincronizadas.
@@ -86,6 +93,7 @@ Mapa de rotas ([exemplo](examples/multitela.routes.json)); `native: null` marca 
 | [`packages/core`](packages/core) | Agente: configuração, mapa de rotas, `adb`, scrcpy e proxy |
 | [`packages/ui`](packages/ui) | Painel: telas web, app nativo, atividade e configurações. Instalável como PWA |
 | [`packages/cli`](packages/cli) | Comando `multitela` |
+| [`assets/brand`](assets/brand) | Logo, ícones do PWA e a animação de carregamento (`multitela-loading.html`) |
 
 Os pacotes importam uns aos outros por caminho relativo, porque o `npx github:...` não liga os workspaces.
 

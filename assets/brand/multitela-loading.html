@@ -1,0 +1,32 @@
+<!--
+  Multitela · carregamento
+  Cole o <style> uma vez no painel e o <svg> dentro do quadro do aparelho.
+  Cores: --mt-ink (telas apagadas) e --mt-accent (linha). Cada instância precisa de um id de clipPath único.
+  Ciclo: 1,8 s, a linha entra pela tela do site, para e sai pela tela do app. Sem rebote.
+  prefers-reduced-motion: a linha fica parada e só pulsa a opacidade (2,4 s).
+-->
+<style>
+  .mt-loader { width: 56px; height: 56px; display: block; }
+  .mt-loader .mt-g { fill: var(--mt-ink, #E9EEEE); opacity: .17; }
+  .mt-loader .mt-bar { fill: var(--mt-accent, #0B9F86); animation: mt-wipe 1.8s cubic-bezier(.65, 0, .35, 1) infinite; }
+  @keyframes mt-wipe {
+    0% { transform: translateX(-40px); }
+    45%, 60% { transform: translateX(0); }
+    100% { transform: translateX(40px); }
+  }
+  @keyframes mt-pulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) {
+    .mt-loader .mt-bar { animation: mt-pulse 2.4s ease-in-out infinite; }
+  }
+  .mt-state { display: grid; gap: 12px; justify-items: center; text-align: center; color: #E9EEEE; font: 500 13px/1.4 Geist, ui-sans-serif, system-ui, sans-serif; }
+</style>
+
+<div class="mt-state" role="status">
+  <svg class="mt-loader" viewBox="0 0 48 48" aria-hidden="true">
+    <defs><clipPath id="mt-clip-1"><rect x="4" y="21.5" width="40" height="5"/></clipPath></defs>
+    <rect class="mt-g" x="4" y="14" width="25" height="20" rx="3"/>
+    <rect class="mt-g" x="32" y="7" width="12" height="34" rx="3.5"/>
+    <g clip-path="url(#mt-clip-1)"><rect class="mt-bar" x="4" y="21.5" width="40" height="5"/></g>
+  </svg>
+  <span>Ligando o Android…</span>
+</div>
