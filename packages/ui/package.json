@@ -1,0 +1,7 @@
+{
+  "name": "@multitela/ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Painel da Multitela (telas web, app nativo, atividade e configurações). Servido pelo agente em localhost; instalável como PWA.",
+  "type": "module"
+}

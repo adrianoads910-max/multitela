@@ -1,0 +1,11 @@
+{
+  "web": { "url": "http://localhost:3000" },
+  "engine": "auto",
+  "metro": 8081,
+  "android": {
+    "package": "com.exemplo.meuapp",
+    "scheme": "meuapp",
+    "navigate": "expo-agent-cli"
+  },
+  "routes": "./multitela.routes.json"
+}

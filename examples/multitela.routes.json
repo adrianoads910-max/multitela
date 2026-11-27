@@ -1,0 +1,6 @@
+[
+  { "web": "/", "native": "/" },
+  { "web": "/clientes", "native": "/mais/clientes" },
+  { "web": "/clientes/:id", "native": "/mais/clientes/:id" },
+  { "web": "/relatorios", "native": null }
+]

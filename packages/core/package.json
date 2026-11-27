@@ -1,0 +1,10 @@
+{
+  "name": "@multitela/core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agente local da Multitela: configuração, mapa de rotas e, nas próximas versões, adb, scrcpy e proxy.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  }
+}
